@@ -4,18 +4,24 @@ An experimental advisor that puts a **gold crown** over the choice that best fit
 
 **Version:** 0.4.2 alpha · **By:** [johndrcombs-cmd](https://github.com/johndrcombs-cmd) · [Report a bug](https://github.com/johndrcombs-cmd/IslandSynergy/issues)
 
+[Download the v0.4.2 alpha Vortex ZIP](https://github.com/johndrcombs-cmd/IslandSynergy/releases/download/v0.4.2-alpha/IslandSynergy-0.4.2-alpha-Vortex.zip)
+
 ## Install
 
 Install [UE4SS for Crab Champions](https://www.nexusmods.com/crabchampions/mods/39) first. The loader is not bundled.
 
+**Vortex:** Close the game. In your Crab Champions profile, choose **Install From File** and select `IslandSynergy-0.4.2-alpha-Vortex.zip`, not GitHub's source archive. Enable it and deploy. If prompted for the mod type, use **Engine Injector**.
+
+**Manual:**
+
 1. Close the game.
-2. Download this repository (**Code > Download ZIP**) and extract it.
+2. Download the ZIP above and extract it.
 3. Copy the `CrabChampions` folder into the folder containing `CrabChampions.exe`.
 4. Check that `CrabChampions/Binaries/Win64/ue4ss/Mods/IslandSynergy/` contains `enabled.txt` and `Scripts/main.lua`.
 
-`vortex_override_instructions.json` is only used by packaged Vortex ZIPs. GitHub's source ZIP is not a Vortex package.
+`vortex_override_instructions.json` is for Vortex only.
 
-To remove the mod, delete just the `IslandSynergy` folder and leave the shared loader in place.
+To remove the mod, disable it in Vortex and deploy. For a manual install, delete just the `IslandSynergy` folder and leave the shared loader in place.
 
 ## Controls
 
