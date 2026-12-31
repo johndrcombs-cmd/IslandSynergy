@@ -1,0 +1,61 @@
+[
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\enabled.txt",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\enabled.txt"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\main.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\main.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\rank.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\rank.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\adapter.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\adapter.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\inspect.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\inspect.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\catalog.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\catalog.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\crown.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\crown.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\advice.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\advice.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\shop.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\shop.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\strategy.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\strategy.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\portals.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandSynergy\\Scripts\\portals.lua"
+  },
+  {
+    "type": "setmodtype",
+    "value": "dinput"
+  }
+]
